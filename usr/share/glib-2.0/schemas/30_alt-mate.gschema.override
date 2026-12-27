@@ -123,7 +123,6 @@ zoom-percent=150
 
 [org.appmenu.gtk-module]
 blacklist=['appmenu-mate', 'mate-hud', 'mate-indicator-applet','mate-indicator-applet-appmenu','mate-indicator-applet-complete', 'mate-menu', 'mate-panel']
-whitelist=['firefox', 'thunderbird']
 
 [org.valapanel.toplevel.appmenu:MATE]
 bold-application-name=true
@@ -248,9 +247,9 @@ toplevel-id='top'
 position=0
 panel-right-stick=true
 locked=true
- 
+
 ### bottom panel elements
- 
+
 [org.mate.panel.objectsshow-desktop]
 object-type='applet'
 applet-iid='WnckletFactory::ShowDesktopApplet'
